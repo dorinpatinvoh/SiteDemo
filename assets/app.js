@@ -60,7 +60,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
   const io = new IntersectionObserver(entries => entries.forEach(en => {
     if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); }
   }), { threshold: .12 });
-  document.querySelectorAll('.card,.work-card,.price-card,.step,.stat,.cta-panel,.request-wrap,.info-block').forEach(el => {
+  document.querySelectorAll('.card,.gallery-item,.work-card,.price-card,.step,.stat,.cta-panel,.request-wrap,.info-block').forEach(el => {
     el.classList.add('reveal'); io.observe(el);
   });
 }
